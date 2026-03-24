@@ -6,9 +6,11 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/nilspolek/argo-tutorial  # Update with your repo
+    repoURL: https://github.com/nilspolek/argo-tutorial
     targetRevision: HEAD
-    path: dist  # cdk8s outputs to dist/
+    path: dist
+    plugin:
+      name: kustomize
   destination:
     server: https://kubernetes.default.svc
     namespace: default
